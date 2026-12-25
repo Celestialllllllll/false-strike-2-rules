@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10130f">
+  <meta name="description" content="The False Strike 2 player handbook. Find match rules, scoring, and fair-play guidance.">
+  <title>False Strike 2 — Player Handbook</title>
+  <style>
+    :root{color-scheme:dark;--bg:#10130f;--panel:#171b16;--panel2:#1e241d;--line:#30392d;--text:#f2f3e9;--muted:#a8b09f;--lime:#c7f36a;--orange:#ff805e;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.55}a{color:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topbar{height:68px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;letter-spacing:.09em;font-size:.82rem}.mark{width:30px;height:30px;background:var(--lime);color:#11150d;display:grid;place-items:center;font-family:var(--mono);font-size:1rem;font-weight:900;clip-path:polygon(0 0,100% 0,100% 72%,72% 100%,0 100%)}.top-meta{color:var(--muted);font: .72rem var(--mono);letter-spacing:.08em}.hero{padding:70px 0 46px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:end;border-bottom:1px solid var(--line);position:relative;overflow:hidden}.hero:after{content:"FS/02";position:absolute;right:0;top:20px;font:900 clamp(5rem,16vw,12rem)/1 var(--mono);letter-spacing:-.12em;color:rgba(255,255,255,.025);pointer-events:none}.eyebrow{color:var(--lime);font:700 .72rem var(--mono);letter-spacing:.14em;text-transform:uppercase}.hero h1{font-size:clamp(2.6rem,7vw,5.8rem);line-height:.94;letter-spacing:-.075em;margin:16px 0 18px;max-width:760px}.hero h1 span{color:var(--lime)}.lede{color:var(--muted);max-width:590px;margin:0;font-size:1.02rem}.draft{position:relative;z-index:1;border:1px solid #4b543d;background:#20271b;color:var(--lime);padding:11px 14px;font:700 .7rem var(--mono);letter-spacing:.07em;text-transform:uppercase;white-space:nowrap}.draft:before{content:"";display:inline-block;width:7px;height:7px;background:var(--orange);border-radius:50%;margin:0 9px 1px 0}
+    .toolbar{display:flex;gap:12px;align-items:center;margin:26px 0 20px;flex-wrap:wrap}.search{flex:1;min-width:230px;position:relative}.search span{position:absolute;left:15px;top:12px;color:var(--muted);font:1rem var(--mono)}.search input{width:100%;height:46px;background:var(--panel);border:1px solid var(--line);padding:0 16px 0 42px;color:var(--text);font: .9rem var(--sans);outline:none}.search input:focus{border-color:var(--lime)}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{background:transparent;border:1px solid var(--line);color:var(--muted);padding:10px 13px;font:700 .68rem var(--mono);letter-spacing:.04em;text-transform:uppercase;cursor:pointer}.filter:hover,.filter[aria-pressed="true"]{background:var(--lime);border-color:var(--lime);color:#10130f}
+    .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:34px;padding:10px 0 80px}.toc{position:sticky;top:24px;align-self:start;border:1px solid var(--line);background:var(--panel);padding:20px}.toc-title{color:var(--muted);font:700 .66rem var(--mono);letter-spacing:.12em;text-transform:uppercase;margin:0 0 14px}.toc a{display:block;text-decoration:none;color:var(--muted);font-size:.82rem;padding:8px 0;border-top:1px solid #252c24}.toc a:hover{color:var(--lime)}.toc-note{margin:20px 0 0;padding-top:14px;border-top:1px solid var(--line);font: .68rem/1.6 var(--mono);color:var(--muted)}.cards{display:grid;gap:12px}.rule{background:var(--panel);border:1px solid var(--line);padding:24px;scroll-margin-top:20px}.rule-head{display:flex;align-items:flex-start;gap:16px}.number{color:var(--lime);font:700 .72rem var(--mono);padding-top:5px}.rule h2{font-size:1.12rem;letter-spacing:-.02em;margin:0}.tag{margin-left:auto;border:1px solid var(--line);padding:4px 8px;color:var(--muted);font: .63rem var(--mono);text-transform:uppercase;white-space:nowrap}.rule p{color:var(--muted);margin:12px 0 0 34px;font-size:.91rem;max-width:680px}.placeholder{color:#d5d9c8!important;font-style:italic}.rule .hint{color:#727d6c;font: .67rem var(--mono);letter-spacing:.04em;margin-top:10px}.empty{display:none;padding:36px;border:1px dashed var(--line);color:var(--muted);text-align:center}.foot{border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted);font: .68rem var(--mono);display:flex;justify-content:space-between;gap:20px}.foot a{color:var(--lime);text-decoration:none}
+    @media(max-width:760px){.wrap{width:min(100% - 28px,620px)}.hero{grid-template-columns:1fr;padding:54px 0 32px;gap:22px}.draft{justify-self:start}.layout{grid-template-columns:1fr;gap:20px}.toc{position:static;display:flex;align-items:center;gap:12px;overflow-x:auto;padding:12px}.toc-title,.toc-note{display:none}.toc a{white-space:nowrap;border:0;padding:4px 0}.toolbar{align-items:stretch}.filters{width:100%}.filter{flex:1}.rule{padding:20px}.foot{flex-direction:column;gap:7px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <header class="topbar wrap">
+    <a class="brand" href="#top" aria-label="False Strike 2 handbook home"><span class="mark">F</span><span>FALSE STRIKE <span style="color:var(--lime)">02</span></span></a>
+    <span class="top-meta">PLAYER HANDBOOK / RULES INDEX</span>
+  </header>
+  <main id="top" class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div><div class="eyebrow">Field manual / Community edition</div><h1 id="title">KNOW THE<br><span>RULES.</span></h1><p class="lede">A single source of truth for False Strike 2 matches. Check the rules before you queue, settle questions fast, and keep every round fair.</p></div>
+      <div class="draft">Draft — add official rules</div>
+    </section>
+    <section class="toolbar" aria-label="Find a rule">
+      <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search the handbook..." aria-label="Search rules"></label>
+      <div class="filters" role="group" aria-label="Filter rules by category">
+        <button class="filter" type="button" data-filter="all" aria-pressed="true">All rules</button>
+        <button class="filter" type="button" data-filter="match" aria-pressed="false">Match</button>
+        <button class="filter" type="button" data-filter="scoring" aria-pressed="false">Scoring</button>
+        <button class="filter" type="button" data-filter="conduct" aria-pressed="false">Conduct</button>
+      </div>
+    </section>
+    <div class="layout">
+      <nav class="toc" aria-label="Rules contents">
+        <p class="toc-title">On this page</p>
+        <a href="#objective">01 / Objective</a><a href="#setup">02 / Setup</a><a href="#match-flow">03 / Match flow</a><a href="#actions">04 / Actions</a><a href="#scoring">05 / Scoring</a><a href="#conduct">06 / Fair play</a><a href="#disputes">07 / Disputes</a>
+        <p class="toc-note">RULES STATUS<br>Starter template. Replace draft notes with your official rules before sharing.</p>
+      </nav>
+      <section class="cards" id="rules" aria-label="Game rules">
+        <article class="rule" id="objective" data-category="match" data-search="objective goal win victory">
+          <div class="rule-head"><span class="number">01</span><h2>Game objective</h2><span class="tag">Match</span></div>
+          <p class="placeholder">Add the official objective: what players or teams are trying to accomplish to win.</p><p class="hint">Include any mode-specific objective conditions.</p>
+        </article>
+        <article class="rule" id="setup" data-category="match" data-search="setup players teams loadout start">
+          <div class="rule-head"><span class="number">02</span><h2>Match setup</h2><span class="tag">Match</span></div>
+          <p class="placeholder">Specify player or team limits, eligible modes, required settings, and how a match is started.</p><p class="hint">List any bans, picks, or pre-match checks here.</p>
+        </article>
+        <article class="rule" id="match-flow" data-category="match" data-search="round turn phase match flow timing">
+          <div class="rule-head"><span class="number">03</span><h2>How a match works</h2><span class="tag">Match</span></div>
+          <p class="placeholder">Describe the round sequence, turn or phase order, timers, and what happens between rounds.</p><p class="hint">Clarify pauses, disconnects, and restarts.</p>
+        </article>
+        <article class="rule" id="actions" data-category="match" data-search="actions equipment abilities items gameplay">
+          <div class="rule-head"><span class="number">04</span><h2>Actions &amp; equipment</h2><span class="tag">Match</span></div>
+          <p class="placeholder">Explain any limits on weapons, equipment, abilities, map choices, or other in-game actions.</p><p class="hint">Separate standard play from tournament or custom rules.</p>
+        </article>
+        <article class="rule" id="scoring" data-category="scoring" data-search="score points win tie breaker results">
+          <div class="rule-head"><span class="number">05</span><h2>Scoring &amp; results</h2><span class="tag">Scoring</span></div>
+          <p class="placeholder">Add how points are earned, the win condition, match length, and any tiebreaker.</p><p class="hint">State what result players should report and where.</p>
+        </article>
+        <article class="rule" id="conduct" data-category="conduct" data-search="fair play cheating exploit harassment conduct">
+          <div class="rule-head"><span class="number">06</span><h2>Fair play</h2><span class="tag">Conduct</span></div>
+          <p class="placeholder">List prohibited conduct and the consequences for cheating, exploits, harassment, or unsporting behavior.</p><p class="hint">Make enforcement and appeal expectations clear.</p>
+        </article>
+        <article class="rule" id="disputes" data-category="conduct" data-search="dispute issue admin evidence appeal">
+          <div class="rule-head"><span class="number">07</span><h2>Disputes &amp; rulings</h2><span class="tag">Conduct</span></div>
+          <p class="placeholder">Tell players how to raise a dispute, what evidence to include, and who makes the final ruling.</p><p class="hint">Add a contact or community link when you have one.</p>
+        </article>
+        <div class="empty" id="empty" role="status">No rules match your search. Try a different term or category.</div>
+      </section>
+    </div>
+  </main>
+  <footer class="foot wrap"><span>FALSE STRIKE 2 / COMMUNITY RULES</span><span>Keep this handbook current. <a href="https://github.com/Celestialllllllll/false-strike-2-rules">Edit on GitHub ↗</a></span></footer>
+  <script>
+    const cards = [...document.querySelectorAll('.rule')];
+    const search = document.querySelector('#search');
+    const empty = document.querySelector('#empty');
+    let category = 'all';
+    function updateRules() {
+      const query = search.value.trim().toLowerCase();
+      let visible = 0;
+      for (const card of cards) {
+        const matches = (category === 'all' || card.dataset.category === category) &&
+          (card.textContent.toLowerCase().includes(query) || card.dataset.search.includes(query));
+        card.hidden = !matches;
+        if (matches) visible++;
+      }
+      empty.style.display = visible ? 'none' : 'block';
+    }
+    search.addEventListener('input', updateRules);
+    document.querySelectorAll('.filter').forEach(button => button.addEventListener('click', () => {
+      category = button.dataset.filter;
+      document.querySelectorAll('.filter').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      updateRules();
+    }));
+  </script>
+</body>
+</html>
