@@ -24,7 +24,7 @@
   <main id="top" class="wrap">
     <section class="hero" aria-labelledby="title">
       <div><div class="eyebrow">Field manual / Community edition</div><h1 id="title">KNOW THE<br><span>RULES.</span></h1><p class="lede">A single source of truth for False Strike 2 matches. Check the rules before you queue, settle questions fast, and keep every round fair.</p></div>
-      <div class="draft">Draft — add official rules</div>
+      <div class="draft">Community rules</div>
     </section>
     <section class="toolbar" aria-label="Find a rule">
       <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search the handbook..." aria-label="Search rules"></label>
@@ -38,37 +38,49 @@
     <div class="layout">
       <nav class="toc" aria-label="Rules contents">
         <p class="toc-title">On this page</p>
-        <a href="#objective">01 / Objective</a><a href="#setup">02 / Setup</a><a href="#match-flow">03 / Match flow</a><a href="#actions">04 / Actions</a><a href="#scoring">05 / Scoring</a><a href="#conduct">06 / Fair play</a><a href="#disputes">07 / Disputes</a>
-        <p class="toc-note">RULES STATUS<br>Starter template. Replace draft notes with your official rules before sharing.</p>
+        <a href="#external-cheats">01 / External cheats</a><a href="#reverse-engineering">02 / Reverse engineering</a><a href="#skin-changes">03 / Skin changes</a>
+        <p class="toc-note">RULES STATUS<br>Three community rules are listed here.</p>
       </nav>
+      <!--
+        EDIT THE RULES IN THIS SECTION:
+        - Search for "RULE TEXT:" to find the rule wording.
+        - Edit the sentence in the paragraph immediately below that marker.
+        - The heading above it is the rule name; edit it too if you want to rename the rule.
+        - Leave id, data-category, and data-search in place so page links, filters, and search keep working.
+        - To add a search word, add it to that card's data-search value, separated by spaces.
+      -->
       <section class="cards" id="rules" aria-label="Game rules">
-        <article class="rule" id="objective" data-category="match" data-search="objective goal win victory">
-          <div class="rule-head"><span class="number">01</span><h2>Game objective</h2><span class="tag">Match</span></div>
-          <p class="placeholder">Add the official objective: what players or teams are trying to accomplish to win.</p><p class="hint">Include any mode-specific objective conditions.</p>
+        <!-- RULE 01: No external cheats -->
+        <article class="rule" id="external-cheats" data-category="conduct" data-search="external cheats third-party cheating tools">
+          <div class="rule-head">
+            <span class="number">01</span>
+            <h2>No external cheats</h2>
+            <span class="tag">Conduct</span>
+          </div>
+          <!-- RULE TEXT: edit the sentence in the paragraph below. -->
+          <p>External cheats or third-party cheating tools are not allowed.</p>
         </article>
-        <article class="rule" id="setup" data-category="match" data-search="setup players teams loadout start">
-          <div class="rule-head"><span class="number">02</span><h2>Match setup</h2><span class="tag">Match</span></div>
-          <p class="placeholder">Specify player or team limits, eligible modes, required settings, and how a match is started.</p><p class="hint">List any bans, picks, or pre-match checks here.</p>
+
+        <!-- RULE 02: No reverse engineering or decompiling -->
+        <article class="rule" id="reverse-engineering" data-category="conduct" data-search="reverse engineering decompiling decompile">
+          <div class="rule-head">
+            <span class="number">02</span>
+            <h2>No reverse engineering or decompiling</h2>
+            <span class="tag">Conduct</span>
+          </div>
+          <!-- RULE TEXT: edit the sentence in the paragraph below. -->
+          <p>Reverse engineering or decompiling the game is not allowed.</p>
         </article>
-        <article class="rule" id="match-flow" data-category="match" data-search="round turn phase match flow timing">
-          <div class="rule-head"><span class="number">03</span><h2>How a match works</h2><span class="tag">Match</span></div>
-          <p class="placeholder">Describe the round sequence, turn or phase order, timers, and what happens between rounds.</p><p class="hint">Clarify pauses, disconnects, and restarts.</p>
-        </article>
-        <article class="rule" id="actions" data-category="match" data-search="actions equipment abilities items gameplay">
-          <div class="rule-head"><span class="number">04</span><h2>Actions &amp; equipment</h2><span class="tag">Match</span></div>
-          <p class="placeholder">Explain any limits on weapons, equipment, abilities, map choices, or other in-game actions.</p><p class="hint">Separate standard play from tournament or custom rules.</p>
-        </article>
-        <article class="rule" id="scoring" data-category="scoring" data-search="score points win tie breaker results">
-          <div class="rule-head"><span class="number">05</span><h2>Scoring &amp; results</h2><span class="tag">Scoring</span></div>
-          <p class="placeholder">Add how points are earned, the win condition, match length, and any tiebreaker.</p><p class="hint">State what result players should report and where.</p>
-        </article>
-        <article class="rule" id="conduct" data-category="conduct" data-search="fair play cheating exploit harassment conduct">
-          <div class="rule-head"><span class="number">06</span><h2>Fair play</h2><span class="tag">Conduct</span></div>
-          <p class="placeholder">List prohibited conduct and the consequences for cheating, exploits, harassment, or unsporting behavior.</p><p class="hint">Make enforcement and appeal expectations clear.</p>
-        </article>
-        <article class="rule" id="disputes" data-category="conduct" data-search="dispute issue admin evidence appeal">
-          <div class="rule-head"><span class="number">07</span><h2>Disputes &amp; rulings</h2><span class="tag">Conduct</span></div>
-          <p class="placeholder">Tell players how to raise a dispute, what evidence to include, and who makes the final ruling.</p><p class="hint">Add a contact or community link when you have one.</p>
+
+        <!-- RULE 03: Skin changes are allowed -->
+        <article class="rule" id="skin-changes" data-category="conduct" data-search="skin skins changing customization">
+          <div class="rule-head">
+            <span class="number">03</span>
+            <h2>Skin changes are allowed</h2>
+            <span class="tag">Conduct</span>
+          </div>
+          <!-- RULE TEXT: edit the sentence in the paragraph below. -->
+          <p>Changing skins is allowed.</p>
         </article>
         <div class="empty" id="empty" role="status">No rules match your search. Try a different term or category.</div>
       </section>
