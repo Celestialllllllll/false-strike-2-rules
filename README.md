@@ -8,7 +8,7 @@ Edit `index.html` and replace the draft prompts in each numbered rule card with 
 
 ## Publish on GitHub Pages
 
-The workflow in `.github/workflows/pages.yml` deploys the site automatically when changes are pushed to `main`. In the repository, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source if it is not already selected. After the first successful workflow run, the site will be available at:
+For first-time setup, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source. Then open **Actions → Deploy rules site → Run workflow** to publish. Later pushes to `main` will deploy automatically. After a successful run, the site will be available at:
 
 `https://celestialllllllll.github.io/false-strike-2-rules/`
 
